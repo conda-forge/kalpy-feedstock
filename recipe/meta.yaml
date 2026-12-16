@@ -1,4 +1,4 @@
-{% set version = "0.10.6" %}
+{% set version = "0.10.7" %}
 {% set kaldi_version = "5.5.1172" %}
 {% set openfst_version = "1.8.4" %}
 
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/k/kalpy-kaldi/kalpy_kaldi-{{ version }}.tar.gz
-  sha256: 3b8ab8b7a0d1bad3dbd1a6d1cf937a0fe9196bb4a5918a81bbf45f9d7c9e9cc8
+  sha256: 6d1e90833d7d6261b74c450d4b927b73772f0fb076aa33140f0b24f883bcb9c7
 
 build:
   number: 0
